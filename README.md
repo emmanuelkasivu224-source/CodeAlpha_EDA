@@ -8,7 +8,7 @@ A complete, reproducible exploratory data analysis in Python (**pandas, SciPy, M
 
 > Educational analysis of a public research dataset. It is not a medical tool and must never be used to diagnose anyone.
 
-**Notebook:** [`Task2_EDA_Breast_Cancer.ipynb`](Task2_EDA_Breast_Cancer.ipynb)
+**Notebook:** [`Task2_EDA.ipynb`](Task2_EDA.ipynb)
 
 ![Effect sizes of all 30 measurements](figures/09_effect_sizes_all_features.png)
 
@@ -36,9 +36,9 @@ A complete, reproducible exploratory data analysis in Python (**pandas, SciPy, M
 
 ## Repository structure
 ```
-CodeAlpha_EDA_BreastCancer/
+CodeAlpha_EDA/
 ├── README.md                          <- you are here
-├── Task2_EDA_Breast_Cancer.ipynb      <- the full analysis (57 cells, saved with outputs)
+├── Task2_EDA.ipynb      <- the full analysis (57 cells, saved with outputs)
 ├── LICENSE
 ├── requirements.txt                   <- Python libraries needed
 ├── run_all.py                         <- re-runs the notebook and the checks with one command
@@ -69,12 +69,12 @@ CodeAlpha_EDA_BreastCancer/
 
 **Option B: run locally** (Python 3.10 or newer recommended)
 ```bash
-git clone https://github.com/<your-username>/CodeAlpha_EDA_BreastCancer.git
-cd CodeAlpha_EDA_BreastCancer
+git clone https://github.com/<emmanuelkasivu224-source>/CodeAlpha_EDA.git
+cd CodeAlpha_EDA
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-jupyter notebook                   # open Task2_EDA_Breast_Cancer.ipynb
+jupyter notebook                   # open Task2_EDA.ipynb
 ```
 
 **Option C: regenerate everything with one command** (no Jupyter needed)
@@ -85,8 +85,8 @@ This executes the notebook, rewrites every figure and table, and runs the reposi
 
 **Option D: Google Colab.** Open the notebook from GitHub in Colab (File > Open notebook > GitHub tab), then run this in the first cell and continue with the rest:
 ```python
-!git clone https://github.com/<your-username>/CodeAlpha_EDA_BreastCancer.git
-%cd CodeAlpha_EDA_BreastCancer
+!git clone https://github.com/<emmmanuelkasivu224-source>/CodeAlpha_EDA.git
+%cd CodeAlpha_EDA
 !pip install -q -r requirements.txt
 ```
 
