@@ -1,0 +1,8 @@
+check,result,verdict
+Missing values,"0 missing cells out of 17,639",✅ nothing to fix
+Duplicate rows,0 exact duplicates,✅ none
+Constant columns,0 columns with a single value,✅ none
+Label spelling,"labels found: ['benign', 'malignant']",✅ consistent
+Impossible values (size or texture <= 0),0 values,✅ none
+Ranges match the official documentation,"mean radius, mean area, worst area",✅ match
+Zeros in the data,"mean_concavity: 13, mean_concave_points: 13, concavity_error: 13, concave_points_error: 13, worst_concavity: 13, worst_concave_points: 13","🔎 plausible, explained below"

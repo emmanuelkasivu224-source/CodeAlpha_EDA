@@ -1,0 +1,5 @@
+model,accuracy,roc_auc
+Baseline: always guess 'benign',0.627 ± 0.004,0.500 ± 0.000
+Top 3 measurements (chosen inside each fold),0.937 ± 0.018,0.987 ± 0.009
+10 average (mean) measurements,0.939 ± 0.013,0.986 ± 0.005
+All 30 measurements,0.976 ± 0.013,0.995 ± 0.005
